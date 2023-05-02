@@ -1,3 +1,8 @@
+Here is a list of fonts that can be used in Make it a Quote.<br>
+In general, English is included even if the Language is a non-Latin font.
+
+If you want to specify the font, specify the font name after `font=` like `font=pop`.
+
 ## M PLUS Rounded 1c (default)
 Name: `mplus`<br>
 Language: Japanese<br>
