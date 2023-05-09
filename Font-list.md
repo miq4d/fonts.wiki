@@ -7,7 +7,8 @@ If you want to specify the font, specify the font name after `font=` like `font=
 Name: `mplus`<br>
 Language: Japanese<br>
 Bold compatible: Yes<br>
-Source: [Google Fonts](https://fonts.google.com/specimen/M+PLUS+Rounded+1c)
+Source: [Google Fonts](https://fonts.google.com/specimen/M+PLUS+Rounded+1c)<br>
+Sample: ![](https://user-images.githubusercontent.com/67305123/236986278-2ac6095c-f0f6-4d1c-8ea6-754e3040446d.png)
 
 ## Bruno Ace SC
 Name: `bruno`<br>
@@ -25,13 +26,15 @@ Source: [Google Fonts](https://fonts.google.com/specimen/Castoro+Titling)
 Name: `dela`<br>
 Language: Japanese<br>
 Bold compatible: No<br>
-Source: [Google Fonts](https://fonts.google.com/specimen/Dela+Gothic+One)
+Source: [Google Fonts](https://fonts.google.com/specimen/Dela+Gothic+One)<br>
+Sample: ![](https://user-images.githubusercontent.com/67305123/236986342-c59439cf-4331-4384-81f9-16c7f90d7cdd.png)
 
 ## DotGothic16
 Name: `dot`<br>
 Language: Japanese<br>
 Bold compatible: No<br>
-Source: [Google Fonts](https://fonts.google.com/specimen/DotGothic16)
+Source: [Google Fonts](https://fonts.google.com/specimen/DotGothic16)<br>
+Sample: ![](https://user-images.githubusercontent.com/67305123/236986380-ddb170f9-1bb3-4497-8350-79b2a0bf80d2.png)
 
 ## Exo 2
 Name: `exo2`<br>
@@ -49,7 +52,8 @@ Source: [Google Fonts](https://fonts.google.com/specimen/Inconsolata)
 Name: `jiyu`<br>
 Language: Japanese<br>
 Bold compatible: No<br>
-Source: [たぬきフォント](https://tanukifont.com/jiyu-no-tsubasa/)
+Source: [たぬきフォント](https://tanukifont.com/jiyu-no-tsubasa/)<br>
+Sample: ![](https://user-images.githubusercontent.com/67305123/236986437-69d72c2e-e09d-470f-b062-f127ab6cbbb4.png)
 
 ## Poltawski Nowy
 Name: `poltawski`<br>
@@ -61,13 +65,15 @@ Source: [Google Fonts](https://fonts.google.com/specimen/Poltawski+Nowy)
 Name: `pop`<br>
 Language: Japanese<br>
 Bold compatible: No<br>
-Source: [Google Fonts](https://fonts.google.com/specimen/Hachi+Maru+Pop)
+Source: [Google Fonts](https://fonts.google.com/specimen/Hachi+Maru+Pop)<br>
+Sample: ![](https://user-images.githubusercontent.com/67305123/236986484-f14360bb-e1a5-437e-a0d1-f3f624298c73.png)
 
 ## Rampart One
 Name: `rampart`<br>
 Language: Japanese<br>
 Bold compatible: No<br>
-Source: [Google Fonts](https://fonts.google.com/specimen/Rampart+One)
+Source: [Google Fonts](https://fonts.google.com/specimen/Rampart+One)<br>
+Sample: ![](https://user-images.githubusercontent.com/67305123/236986525-574fa5b0-20fb-46df-bd88-69d0eddd40df.png)
 
 ## Reggae One
 Name: `reggae`<br>
