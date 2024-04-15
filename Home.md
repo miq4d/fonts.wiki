@@ -1,1 +1,0 @@
-[Click here to see the font list](https://github.com/miq4d/fonts/wiki/Font-list)
